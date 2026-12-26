@@ -22,10 +22,10 @@ module.exports = {
 ```
 The layout for a configuration is `[domain]/[encrypted configuration]/manifest.json`. If I wanted to in the future I would move away from configuration in the URL and move towards encrypted uuid:password configurations stored on the server. This would solve the issue of the length limit being reached for importing an addon. It would also mean you can only decrypt the addon if you have secret, uuid, and password.
 
-You can find an example of the `.env` in `.env.example`.
+You can find an example of the `.env` in `.env.example`. The secret and base are both required before you start up.
 
 ## Deployment
-Using docker you can build the project.
+Using Docker you can build the project.
 ```
 git clone https://github.com/idonthaveoneatm/w3sp.git
 cd w3sp
@@ -38,3 +38,8 @@ docker compose up
 ```
 ## AI Disclosure
 AI was utilized in the construction of the `Dockerfile` specifically the python installation line.
+
+## Credits
+- [AIOStreams](https://aiostreams.org) - Understanding configuration encryption/decryption
+- [NuvioStreamsAddon](https://github.com/tapframe/NuvioStreamsAddon) - Understanding configuration page and provider flow.
+- Claude - Dockerfile python
