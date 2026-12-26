@@ -1,0 +1,13 @@
+services:
+  w3sp:
+    build: .
+    container_name: w3sp
+    ports:
+      - "8041:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=local
+    volumes:
+      - ./data:/data
+    restart: always
